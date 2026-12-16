@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tisap — stories, ideas and perspectives worth sharing. Explore articles, culture, lifestyle, business and more.">
+  <meta name="theme-color" content="#101820">
+  <title>Tisap | Stories Worth Sharing</title>
+  <style>
+    :root{--ink:#101820;--muted:#64717d;--paper:#f6f5f1;--white:#fff;--accent:#e7a83e;--line:#e6e5df;--dark:#101820}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--dark);color:white}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0}
+    .brand{font-size:30px;font-weight:900;letter-spacing:-1.5px}
+    .brand span{color:var(--accent)}
+    nav{display:flex;gap:24px;flex-wrap:wrap;font-size:14px;color:#e7ebef}
+    nav a:hover{color:var(--accent)}
+    .hero{padding:65px 0 72px;display:grid;grid-template-columns:1.2fr .8fr;gap:38px;align-items:center}
+    .eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-3px;margin:16px 0}
+    .hero p{color:#c6cdd3;max-width:560px;font-size:18px}
+    .hero-art{min-height:280px;border-radius:18px;background:linear-gradient(135deg,#263b4b,#52616b 55%,#d39a43);display:flex;align-items:flex-end;padding:25px;overflow:hidden;position:relative}
+    .hero-art:before{content:"T";position:absolute;right:12px;top:-75px;font-size:330px;font-weight:900;color:#ffffff16;line-height:1}
+    .hero-art strong{position:relative;color:white;font-size:22px;max-width:230px;line-height:1.2}
+    .button{display:inline-block;background:var(--accent);color:#17212a;padding:12px 19px;border-radius:5px;font-weight:800;margin-top:12px}
+    main{padding:54px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}
+    h2{font-size:30px;letter-spacing:-1px;margin:0}
+    .section-head p{color:var(--muted);margin:4px 0 0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+    .thumb{height:165px;background:linear-gradient(135deg,#d7d5cc,#aeb9b8);display:flex;align-items:center;justify-content:center;color:#263744;font-size:42px;font-weight:900}
+    .thumb.gold{background:linear-gradient(135deg,#f1d9a9,#bd8d42)}
+    .thumb.blue{background:linear-gradient(135deg,#c6d7df,#617b8d)}
+    .card-body{padding:20px}
+    .tag{font-size:11px;text-transform:uppercase;letter-spacing:1.4px;color:#a36b13;font-weight:800}
+    h3{font-size:21px;line-height:1.2;margin:9px 0}
+    .card p{color:var(--muted);font-size:14px;margin:0 0 14px}
+    .read{font-size:13px;font-weight:800}
+    .about{margin-top:58px;background:#e9e7df;border-radius:14px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}
+    .about p{color:#53606a;margin-bottom:0}
+    footer{background:var(--dark);color:#d7dce0;padding:32px 0;margin-top:55px}
+    .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .foot small{color:#aeb8c0}
+    @media(max-width:720px){.topbar{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;padding:48px 0}.hero-art{min-height:210px}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr;padding:25px}.section-head{align-items:flex-start;flex-direction:column}nav{gap:15px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="topbar">
+        <a class="brand" href="#">TISAP<span>.</span></a>
+        <nav aria-label="Main navigation">
+          <a href="#home">Home</a><a href="#latest">Latest</a><a href="#about">About</a><a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <section class="hero" id="home">
+        <div>
+          <div class="eyebrow">Ideas · Stories · Perspectives</div>
+          <h1>Stories worth<br>sharing.</h1>
+          <p>Welcome to Tisap — a home for thoughtful articles, fresh perspectives and stories that keep you curious.</p>
+          <a class="button" href="#latest">Explore the stories</a>
+        </div>
+        <div class="hero-art" role="img" aria-label="Abstract editorial artwork">
+          <strong>A fresh perspective starts here.</strong>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="latest">
+      <div class="section-head">
+        <div><div class="eyebrow">The reading room</div><h2>Latest stories</h2><p>Discover ideas and perspectives from Tisap.</p></div>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb gold">01</div>
+          <div class="card-body"><div class="tag">Culture & Society</div><h3>Stories shape how we see the world</h3><p>Thought-provoking perspectives on the people, ideas and moments shaping everyday life.</p><a class="read" href="mailto:hello@tisap.co.ke?subject=Enquiry%20about%20Tisap%20articles">Read more →</a></div>
+        </article>
+        <article class="card">
+          <div class="thumb blue">02</div>
+          <div class="card-body"><div class="tag">Ideas & Innovation</div><h3>Curiosity is the beginning of progress</h3><p>Exploring new ideas, creativity and the people finding different ways to move forward.</p><a class="read" href="mailto:hello@tisap.co.ke?subject=Enquiry%20about%20Tisap%20articles">Read more →</a></div>
+        </article>
+        <article class="card">
+          <div class="thumb">03</div>
+          <div class="card-body"><div class="tag">Lifestyle</div><h3>Making room for a more meaningful life</h3><p>Practical reflections on living, learning and making the most of the opportunities around us.</p><a class="read" href="mailto:hello@tisap.co.ke?subject=Enquiry%20about%20Tisap%20articles">Read more →</a></div>
+        </article>
+      </div>
+      <p style="font-size:13px;color:#64717d;margin-top:16px">These are sample cards to demonstrate the design. We will replace them with your real articles and connect a publishing dashboard in a later step.</p>
+    </section>
+
+    <section class="about" id="about">
+      <div><div class="eyebrow">A little about us</div><h2>Welcome to Tisap.</h2></div>
+      <p>Tisap is an independent digital platform being built to share useful information, engaging stories and fresh perspectives. Our aim is simple: make room for ideas and stories worth your time.</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap foot">
+      <div><a class="brand" href="#">TISAP<span>.</span></a><br><small>Stories worth sharing.</small></div>
+      <div><strong>Get in touch</strong><br><small>Contact details will be added here.</small></div>
+      <small>© <span id="year"></span> Tisap. All rights reserved.</small>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
